@@ -13,5 +13,8 @@
 //  (RLS) do arquivo 1-BANCO-DE-DADOS.sql. Nunca use a service_role aqui.
 // =====================================================================
 
-export const SUPABASE_URL = "";
-export const SUPABASE_ANON_KEY = "";
+export const SUPABASE_URL = "https://yjhbiabrxdiydxaookpk.supabase.co";
+export const SUPABASE_ANON_KEY = "sb_publishable_OVGmm4VwbUq1xMp9s2J4Zw_dXrkjgI8";
+
+//export const SUPABASE_URL = "https://SEU-PROJETO.supabase.co";
+//export const SUPABASE_ANON_KEY = "SUA_CHAVE_sb_publishable";
